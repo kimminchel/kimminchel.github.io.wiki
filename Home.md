@@ -1,9 +1,6 @@
 <!doctype html>
 <html lang="en">
- <head>
-  <meta charset="UTF-8">
-  <title>homework1</title>
- </head>
+
  
  <body>
  <h1>행운의 편지</h1>
